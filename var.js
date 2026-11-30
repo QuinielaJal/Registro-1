@@ -27,7 +27,7 @@ var QJ_CONFIG = {
 
         "pricem":20,
         "cierrem":"MARTES 11 PM",
-        "bolsam":"$300,000 pesos",
+        "bolsam":"+$350,000 pesos",
         "suspIndexm":[],
         "sendBlockFromm":0,
         "sendBlockTom":0
