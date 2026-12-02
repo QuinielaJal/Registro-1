@@ -21,7 +21,7 @@ var QJ_CONFIG = {
     "global": {
         "price":25,
         "cierre":"VIERNES 11 PM",
-        "bolsa":"+$400,000 pesos.",
+        "bolsa":"+$500,000 pesos.",
         "suspIndex":[],
         "sendBlockFrom":0,
         "sendBlockTo":0,
@@ -34,7 +34,7 @@ var QJ_CONFIG = {
         "sendBlockTom":7
     },
     "vendors": {
-        "1": {"tel":"5213330335106","telm":"5213313265676","min2":true,"min2m":true,"sendBlock":true,"sendBlockm":true,"disableRedirect":false,"hideBottomInfo":false,
+        "1": {"tel":"5213330335106","telm":"5213313265676","min2":true,"min2m":true,"sendBlock":false,"sendBlockm":true,"disableRedirect":false,"hideBottomInfo":false,
             "avisom":"<div class='aviso-tit'>🚨 ¡AVISO! 🚨</div>🔸La cuenta HSBC ya fue cancelada, consulta las cuentas disponibles para pagar en el botón:<br><button type='button' class='aviso-pagos'>CUENTAS PARA PAGAR</button>",
             "cuentas": [
                 {"banco":"BBVA","num":"4152 3145 2178 7229","uso":"Solo transferencias","titular":"Eduardo Garcia Valenzuela"},
