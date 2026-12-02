@@ -31,7 +31,7 @@ var QJ_CONFIG = {
         "bolsam":"+$350,000 pesos",
         "suspIndexm":[],
         "sendBlockFromm":2,
-        "sendBlockTom":8
+        "sendBlockTom":7
     },
     "vendors": {
         "1": {"tel":"5213330335106","telm":"5213313265676","min2":true,"min2m":true,"sendBlock":true,"sendBlockm":true,"disableRedirect":false,"hideBottomInfo":false,
