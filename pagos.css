@@ -66,6 +66,44 @@
     transition: transform .1s ease;
 }
 #pagos .pg-abrir:active{ transform: scale(.97); }
+#avisom{
+    width: 92%;
+    max-width: 360px;
+    margin: 10px auto 0;
+    padding: 5px 12px 6px;
+    color: #fff;
+    background: linear-gradient(180deg, rgba(200, 30, 30, .92), rgba(120, 0, 0, .92));
+    border: 1px solid rgba(255, 214, 64, .75);
+    border-radius: 10px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, .5), inset 0 1px 0 rgba(255, 255, 255, .18);
+    text-align: center;
+    text-shadow: 1px 2px 1px rgba(0, 0, 0, .6);
+    font-size: min(3.5vw, 13px);
+    font-weight: 600;
+    line-height: 1.25;
+}
+#avisom .aviso-tit{
+    margin-bottom: 1px;
+    color: #ffe27a;
+    font-weight: bold;
+    letter-spacing: .06em;
+}
+.aviso-pagos{
+    margin: 4px 0 0;
+    padding: 3px 9px;
+    border: none;
+    border-radius: 6px;
+    background: linear-gradient(to bottom, #ffe27a, #f2b705);
+    color: #1a1a1a;
+    font: inherit;
+    font-size: .85em;
+    font-weight: bold;
+    text-shadow: none;
+    box-shadow: 1px 1px 6px black;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+.aviso-pagos:active{ transform: scale(.97); }
 #pagos .pg-abrir svg{
     width: 16px;
     height: 16px;

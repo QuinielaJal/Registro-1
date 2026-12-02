@@ -57,6 +57,16 @@ function start(){
     var container = document.getElementById("text");
     mostrarTexto();
     document.getElementById("cantidad").setAttribute("data-bolsa", bolsam);
+    if (window.avisom) { var aviso = document.getElementById("avisom"); aviso.innerHTML = avisom; aviso.hidden = false;
+        aviso.addEventListener("click", function (e) { var b = document.querySelector("#pagos .pg-abrir"); if (b && e.target.closest(".aviso-pagos")) b.click(); });
+        var ajustarManita = function () {
+            var q = document.getElementById("quiniela"), mano = document.getElementById("touchIconDiv");
+            aviso.hidden = true; var base = q.offsetTop; aviso.hidden = false;
+            mano.style.top = (170 + q.offsetTop - base) + "px";
+        };
+        ajustarManita();
+        window.addEventListener("load", ajustarManita);
+        window.addEventListener("resize", ajustarManita); }
 
     // Franja de costo y cierre antes de #text; si falla o hay hideBottomInfo, queda el renglón de la imagen.
     try { if (!hideBottomInfo) Banda.iniciar(cierrem, {ancho: 946, letra: 44.4, precio: 1.32, espacio: 1.02, base: 57.6, centro: 0.0062}); } catch (e) {}

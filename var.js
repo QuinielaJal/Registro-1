@@ -16,6 +16,7 @@
 //   cuentas / cuentasm        opcional: cuentas para pagar de la quiniela / de media semana (sección "Cuentas para pagar").
 //                             Lista de {banco, num, uso, titular, aviso}; solo banco y num son obligatorios.
 //                             num con o sin espacios (se copia sin ellos). Sin cuentas, la sección no aparece.
+//   avisom                    opcional: aviso (HTML) en recuadro rojo arriba de la página de media semana. Vacío = no aparece
 var QJ_CONFIG = {
     "global": {
         "price":25,
@@ -34,6 +35,7 @@ var QJ_CONFIG = {
     },
     "vendors": {
         "1": {"tel":"5213330335106","telm":"5213313265676","min2":true,"min2m":true,"sendBlock":true,"sendBlockm":false,"disableRedirect":false,"hideBottomInfo":false,
+            "avisom":"<div class='aviso-tit'>🚨 ¡AVISO! 🚨</div>🔸La cuenta HSBC ya fue cancelada, consulta las cuentas disponibles para pagar en el botón:<br><button type='button' class='aviso-pagos'>CUENTAS PARA PAGAR</button>",
             "cuentas": [
                 {"banco":"BBVA","num":"4152 3145 2178 7229","uso":"Solo transferencias","titular":"Eduardo Garcia Valenzuela"},
                 {"banco":"Spin OXXO","num":"4217 4702 7189 4913","uso":"Solo depósitos en OXXO"},
@@ -106,7 +108,7 @@ var vendorSlug = (function () {
 })();
 
 // Variables que usan main11.js, mainm.js, whatsapp-utils.js, pagos.js y las páginas de contacto
-var tel, telm, price, pricem, cierre, cierrem, bolsa, bolsam, suspIndex, suspIndexm, min2tels, min2telsm, hideBottomInfo, disableRedirect, cuentas, cuentasm, sendBlock, sendBlockm;
+var tel, telm, price, pricem, cierre, cierrem, bolsa, bolsam, suspIndex, suspIndexm, min2tels, min2telsm, hideBottomInfo, disableRedirect, cuentas, cuentasm, avisom, sendBlock, sendBlockm;
 
 (function () {
     var g = QJ_CONFIG.global;
@@ -129,6 +131,7 @@ var tel, telm, price, pricem, cierre, cierrem, bolsa, bolsam, suspIndex, suspInd
     disableRedirect = !!v.disableRedirect;
     cuentas = v.cuentas || [];
     cuentasm = v.cuentasm || [];
+    avisom = String(v.avisom || "");
     sendBlock = {on: !!v.sendBlock, from: pick("sendBlockFrom"), to: pick("sendBlockTo")};
     sendBlockm = {on: !!v.sendBlockm, from: pick("sendBlockFromm"), to: pick("sendBlockTom")};
 })();
