@@ -35,7 +35,7 @@ var QJ_CONFIG = {
     },
     "vendors": {
         "1": {"tel":"5213330335106","telm":"5213313265676","min2":true,"min2m":true,"sendBlock":true,"sendBlockm":true,"disableRedirect":false,"hideBottomInfo":false,
-            "avisom":"<div class='aviso-tit'>🚨 ¡AVISO! 🚨</div>🔸La cuenta HSBC ya fue cancelada, consulta las cuentas disponibles para pagar en el botón:<br><button type='button' class='aviso-pagos'>CUENTAS PARA PAGAR</button>",
+            "avisom":"<div class='aviso-tit'>🚨 ¡AVISO! 🚨</div>🔸Tenemos nueva cuenta BBVA para transferencias, consultala en el botón:<br><button type='button' class='aviso-pagos'>CUENTAS PARA PAGAR</button>",
             "cuentas": [
                 {"banco":"BBVA","num":"4152 3145 2178 7229","uso":"Solo transferencias","titular":"Eduardo Garcia Valenzuela"},
                 {"banco":"Spin OXXO","num":"4217 4702 7189 4913","uso":"Solo depósitos en OXXO"},
@@ -44,7 +44,7 @@ var QJ_CONFIG = {
                 {"banco":"BanCoppel","num":"4169 1606 5032 3992","uso":"Depósito en sucursal o transferencia BanCoppel","titular":"Eduardo Garcia Valenzuela","aviso":"No depositar en OXXO a esta cuenta"}
             ],
             "cuentasm": [
-                {"banco":"BBVA","num":"4152 3145 2178 7229","uso":"Solo transferencias","titular":"Eduardo Garcia Valenzuela"},
+                {"banco":"BBVA","num":"4152 3147 2565 8069","uso":"Solo transferencias","titular":"Diego Valdivia Martinez"},
                 // {"banco":"HSBC","num":"4213 1661 8559 8962","uso":"Transferencias o depósitos","titular":"Luis Angel Romero Garcia"},
                 {"banco":"Spin OXXO","num":"4217 4701 8488 5602","uso":"Solo depósitos en OXXO"},
                 {"banco":"Spin OXXO","num":"4217 4701 6624 5981","uso":"Solo depósitos en OXXO"},
