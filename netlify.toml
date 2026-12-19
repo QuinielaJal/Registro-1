@@ -1,0 +1,51 @@
+# netlify.toml — respaldo del sitio en Netlify (red de Amazon, fuera de Cloudflare/GitHub).
+# Cloudflare Pages ignora este archivo. Netlify además lee el _redirects existente
+# (/Registro-N -> /Registro-N/  y  /Registro-N/* -> /:splat 200), así que no hay que duplicarlo.
+
+[build]
+  # Copia el sitio a dist/ sin .git, la carpeta functions de Cloudflare ni archivos de config.
+  # No hay build real: es solo para no publicar lo que no debe verse.
+  command = "mkdir -p dist && tar --exclude=./.git --exclude=./dist --exclude=./functions --exclude=./netlify.toml --exclude=./_routes.json --exclude=./.gitignore -cf - . | tar -xf - -C dist"
+  publish = "dist"
+
+# --- Simulador: reemplaza functions/[[ruta]].js de Cloudflare ---
+# El Worker responde /SimuladorQJ con un 307 hacia su propio dominio (workers.dev);
+# estas dos reglas hacen esa redirección aquí para que el usuario se quede en este sitio.
+[[redirects]]
+  from = "/SimuladorQJ"
+  to = "/SimuladorQJ/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/SimuladorQJMS"
+  to = "/SimuladorQJMS/"
+  status = 301
+  force = true
+
+# Proxy (status 200 a otro dominio): el navegador ve este sitio, Netlify trae el contenido del Worker.
+[[redirects]]
+  from = "/SimuladorQJ/*"
+  to = "https://simulador-src.jair-marquez-rubio.workers.dev/SimuladorQJ/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/SimuladorQJMS/*"
+  to = "https://simulador-src.jair-marquez-rubio.workers.dev/SimuladorQJMS/:splat"
+  status = 200
+  force = true
+
+# Rutas desconocidas -> index.html (Cloudflare Pages hace esto cuando no hay 404.html).
+# Sin "force": si el archivo existe, se sirve el archivo.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
