@@ -23,8 +23,8 @@ var QJ_CONFIG = {
         "cierre":"MIERCOLES 11 PM",
         "bolsa":"+$450,000 pesos.\n¡Se reparte todo el acumulado!",
         "suspIndex":[],
-        "sendBlockFrom":2,
-        "sendBlockTo":7,
+        "sendBlockFrom":0,
+        "sendBlockTo":0,
 
         "pricem":20,
         "cierrem":"MARTES 11 PM",
