@@ -23,8 +23,8 @@ var QJ_CONFIG = {
         "cierre":"MIERCOLES 11 PM",
         "bolsa":"+$450,000 pesos.\n¡Se reparte todo el acumulado!",
         "suspIndex":[],
-        "sendBlockFrom":0,
-        "sendBlockTo":0,
+        "sendBlockFrom":2,
+        "sendBlockTo":7,
 
         "pricem":20,
         "cierrem":"MARTES 11 PM",
@@ -34,7 +34,7 @@ var QJ_CONFIG = {
         "sendBlockTom":0
     },
     "vendors": {
-        "1": {"tel":"5213330335106","telm":"5213313265676","min2":true,"min2m":true,"sendBlock":false,"sendBlockm":true,"disableRedirect":false,"hideBottomInfo":false,
+        "1": {"tel":"5213330335106","telm":"5213313265676","min2":true,"min2m":true,"sendBlock":true,"sendBlockm":true,"disableRedirect":false,"hideBottomInfo":false,
             "avisom":"<div class='aviso-tit'>🚨 ¡AVISO! 🚨</div>🔸Tenemos nueva cuenta BBVA para transferencias, consultala en el botón:<br><button type='button' class='aviso-pagos'>CUENTAS PARA PAGAR</button>",
             "cuentas": [
                 {"banco":"BBVA","num":"4152 3145 2178 7229","uso":"Solo transferencias","titular":"Eduardo Garcia Valenzuela"},
