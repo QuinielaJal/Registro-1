@@ -20,7 +20,7 @@
 var QJ_CONFIG = {
     "global": {
         "price":25,
-        "cierre":"MIERCOLES 11 PM",
+        "cierre":"VIERNES 11 PM",
         "bolsa":"+$350,000 pesos.",
         "suspIndex":[],
         "sendBlockFrom":0,
