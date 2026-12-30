@@ -8,9 +8,10 @@
 body{
     max-width: 400px;
     margin: auto;
-    background-color: #7a5a12;
-    background-image: radial-gradient(ellipse at 50% 0%, #f3d77a, #b8891f 55%, #5e420b);
-    background-attachment: fixed;
+    background-color: rgb(48,38,26);
+    background-image: url("../bg/fondo8.jpg");
+    background-repeat: repeat-y;
+    background-position: top;
 }
 
 .quiniela{
